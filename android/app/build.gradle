@@ -1,0 +1,11 @@
+android {
+  namespace "nf.free.dart.myapp"
+  compileSdk 34
+  defaultConfig {
+    applicationId "nf.free.dart.myapp"
+    minSdk 21
+    targetSdk 34
+    versionCode 1
+    versionName "1.0"
+  }
+}
