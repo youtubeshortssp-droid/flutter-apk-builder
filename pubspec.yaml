@@ -1,11 +1,14 @@
-name: recharge_app
-description: Built with DartForge Studio
+name: recharge_pro_app
+description: 6-Screen Mobile Recharge & Bill Pay Flutter App
 publish_to: 'none'
 version: 1.0.0+1
+
 environment:
   sdk: '>=3.2.0 <4.0.0'
+
 dependencies:
   flutter:
     sdk: flutter
+
 flutter:
   uses-material-design: true

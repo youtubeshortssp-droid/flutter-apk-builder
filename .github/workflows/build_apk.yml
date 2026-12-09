@@ -1,5 +1,7 @@
 name: Build Android APK
 on: [push, workflow_dispatch]
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -14,9 +16,14 @@ jobs:
           flutter-version: '3.24.0'
           cache: true
       - run: rm -rf android
-      - run: flutter create --platforms=android --org com.satyam --project-name recharge_app .
+      - run: flutter create --platforms=android --org nf.free.dart --project-name recharge_pro_app .
       - run: flutter pub get
       - run: flutter build apk --release
+      - name: Publish Direct APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "apk-${{ github.run_number }}" build/app/outputs/flutter-apk/app-release.apk --title "APK #${{ github.run_number }}" --notes "Built by DartForge" || true
       - uses: actions/upload-artifact@v4
         with:
           name: app-release-apk
