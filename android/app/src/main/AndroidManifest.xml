@@ -1,6 +1,6 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="nf.free.dart.myapp">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.satyam.app">
   <uses-permission android:name="android.permission.INTERNET"/>
-  <application android:label="DartFree App" android:name="${applicationName}" android:icon="@mipmap/ic_launcher">
+  <application android:label="recharge App" android:name="${applicationName}" android:icon="@mipmap/ic_launcher">
     <activity android:name=".MainActivity" android:exported="true" android:theme="@style/LaunchTheme">
       <intent-filter>
         <action android:name="android.intent.action.MAIN"/>

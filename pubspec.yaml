@@ -1,5 +1,5 @@
-name: dartfree_app
-description: Built on dart.free.nf
+name: recharge_app
+description: Built with DartForge Studio
 publish_to: 'none'
 version: 1.0.0+1
 environment:
@@ -7,6 +7,5 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  webview_flutter: ^4.8.0
 flutter:
   uses-material-design: true

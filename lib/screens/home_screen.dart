@@ -1,26 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:webview_flutter/webview_flutter.dart';
+import '../widgets/custom_card.dart';
 
-class HomeScreen extends StatefulWidget {
+class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
-  @override
-  State<HomeScreen> createState() => _HomeScreenState();
-}
-
-class _HomeScreenState extends State<HomeScreen> {
-  late final WebViewController _ctrl;
-  @override
-  void initState() {
-    super.initState();
-    _ctrl = WebViewController()
-      ..setJavaScriptMode(JavaScriptMode.unrestricted)
-      ..loadRequest(Uri.parse('https://dart.free.nf'));
-  }
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('DartFree App')),
-      body: WebViewWidget(controller: _ctrl),
+      appBar: AppBar(title: const Text('recharge App')),
+      body: const Padding(padding: EdgeInsets.all(16), child: CustomCard(title: 'Welcome to recharge App', subtitle: 'Built in DartForge Flutter Studio.')),
     );
   }
 }

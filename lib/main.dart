@@ -9,7 +9,7 @@ class DartForgeApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'DartFree App',
+      title: 'Recharge App',
       theme: ThemeData(
         colorSchemeSeed: const Color(0xFF4f46e5),
         brightness: Brightness.light,
