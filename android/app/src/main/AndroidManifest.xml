@@ -1,6 +1,6 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="nf.free.dart.rechargepro">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.captchapro.app">
   <uses-permission android:name="android.permission.INTERNET"/>
-  <application android:label="RechargePro" android:name="${applicationName}" android:icon="@mipmap/ic_launcher">
+  <application android:label="CaptchaPro" android:name="${applicationName}" android:icon="@mipmap/ic_launcher">
     <activity android:name=".MainActivity" android:exported="true" android:theme="@style/LaunchTheme">
       <intent-filter>
         <action android:name="android.intent.action.MAIN"/>

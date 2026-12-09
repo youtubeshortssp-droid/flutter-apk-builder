@@ -1,5 +1,5 @@
-name: recharge_pro_app
-description: 6-Screen Mobile Recharge & Bill Pay Flutter App
+name: captcha_pro_studio
+description: Modern 24-Screen Captcha Training & Speed Challenge App with Animations & Lottie
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -9,6 +9,10 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  lottie: ^3.1.2
+  google_fonts: ^6.2.1
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/lottie/

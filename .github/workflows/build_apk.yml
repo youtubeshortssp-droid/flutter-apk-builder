@@ -16,9 +16,15 @@ jobs:
           flutter-version: '3.24.0'
           cache: true
       - run: rm -rf android
-      - run: flutter create --platforms=android --org nf.free.dart --project-name recharge_pro_app .
+      - run: flutter create --platforms=android --org com.captchapro --project-name captcha_pro_studio .
       - run: flutter pub get
       - run: flutter build apk --release
+      - run: flutter build web --release --base-href "/${{ github.event.repository.name }}/"
+      - name: Deploy Real Flutter Web Preview
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ github.token }}
+          publish_dir: ./build/web
       - name: Publish Direct APK
         env:
           GH_TOKEN: ${{ github.token }}
